@@ -1,0 +1,30 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Data files
+data/*.csv
+!data/README_dataset.md
+
+# Model outputs and figures
+outputs/
+figures/
+
+# Logs
+*.log
+
+# Jupyter or temporary files
+*.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# OS and editor files
+.vscode/
+.idea/
